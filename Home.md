@@ -1,1 +1,14 @@
-Welcome to the dittofs wiki!
+# DittoFS contributor wiki
+
+How we work on DittoFS, in plain language. Each page summarizes rules that already live in the repository, and links
+the file it comes from; when a page and its source differ, the source wins and the page gets fixed.
+
+- [Pull requests, reviews and replies](Pull-requests-reviews-and-replies): how to write a PR, review one, and answer a
+  review.
+- [Issue priorities](Issue-priorities): how an item on the project board gets its priority, P0 to P3.
+- [From RFC to plan to epics](From-RFC-to-plan-to-epics): how a design RFC becomes a plan, and each epic a breakdown
+  of subtasks with estimates.
+
+The design itself lives in the RFCs under
+[`docs/internals/rfcs`](https://github.com/cubbit/dittofs/tree/develop/docs/internals/rfcs), and the plans and epic
+breakdowns under [`docs/internals/planning`](https://github.com/cubbit/dittofs/tree/develop/docs/internals/planning).
