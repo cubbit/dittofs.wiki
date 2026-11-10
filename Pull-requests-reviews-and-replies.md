@@ -2,8 +2,10 @@
 
 How we write everything that goes on a DittoFS pull request: the title and description, review comments, the review
 itself, and replies. This page summarizes [#3196](https://github.com/cubbit/dittofs/pull/3196); if they ever differ,
-[`.github/instructions/pr-writing.instructions.md`](https://github.com/cubbit/dittofs/blob/develop/.github/instructions/pr-writing.instructions.md)
-and the [PR template](https://github.com/cubbit/dittofs/blob/develop/.github/pull_request_template.md) win.
+[`.github/instructions/pr-opening.instructions.md`](https://github.com/cubbit/dittofs/blob/develop/.github/instructions/pr-opening.instructions.md)
+(the title and description),
+[`.github/instructions/pr-commenting.instructions.md`](https://github.com/cubbit/dittofs/blob/develop/.github/instructions/pr-commenting.instructions.md)
+(comments, reviews and replies) and the [PR template](https://github.com/cubbit/dittofs/blob/develop/.github/pull_request_template.md) win.
 
 ## Why
 
