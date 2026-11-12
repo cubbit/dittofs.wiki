@@ -42,7 +42,11 @@ Each estimate and each dependency is read from the most specific source that sta
 3. **The plan:** its estimate line and the Blocks column of its epics table, in the markdown only.
 4. **The RFC** defines neither, so it is never read for them.
 
-So an epic with subtask issues counts as the sum of their estimates; one without counts at its own `Estimate`, else at its document's or the plan's figure. Dependencies an issue does not state are read from the level below it: no "blocked by" links means "not stated here", not "depends on nothing". A subtask with none of its own waits on what its epic waits on.
+So an epic with subtask issues counts as the sum of their estimates; one without counts at its own `Estimate`, else at its document's or the plan's figure. **To change an estimate once its issue exists, change the issue.** A later revision of the document does not override it: the sync after a revision fills only an `Estimate` that is empty, and reports a figure that differs.
+
+Dependencies an issue does not state are read from the level below it: no "blocked by" links means "not stated here", not "depends on nothing", while a document line saying `none` means none. **The first subtask of each epic** waits on its own blockers and on everything its epic waits on. That wait is implied: it is not linked on GitHub, but the dashboard, and anyone planning the work, counts it. A subtask with nothing stated anywhere waits on what its epic waits on.
+
+**Sync points** (S1, S2, …, defined in the plan's §3) are named points where the team converges: a set of epics or subtasks done, or an agreement outside the repository. A document may name one in a **Depends on** line for brevity, or for reasons beyond dependencies. GitHub has none, so on the issues each becomes links to what it stands for: the subtask issues it lists, or the epic issues of the epics it waits on. One with nothing in the repository to link (an agreement with another team) stays a `**Waits on:**` line in the issue's body.
 
 ## Making a plan
 
