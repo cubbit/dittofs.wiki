@@ -21,6 +21,29 @@ Conventions for both documents:
 - **Decisions, not progress.** No status, checkboxes or "TBD" placeholders. A document changes, through a pull request, only when a decision does.
 - Graphs are Mermaid, never ASCII art.
 
+## The lifecycle, and where the truth lives
+
+Documents decide; issues track. A document changes only through a pull request, so once the work is under way its current figures live on GitHub, where they can change without one. This section is newer than the skills: until they catch up, it wins on when issues are created and where estimates and dependencies are read.
+
+1. **RFC.** Says what to build. It carries no estimates and no dependencies.
+2. **Roadmap epic.** An issue labeled `roadmap` and `rfc-<n>-<slug>`, on the release's milestone. From here the RFC appears on the burn-up dashboard, with no scope yet.
+3. **Plan.** Splits the RFC into epics, with a first estimate of each and the dependencies between them. Reviewed and approved as a pull request.
+4. **Plan merged.** The epic issues are created as sub-issues of the roadmap epic, each with its `Estimate` and its dependencies on other epics. The plan is now the sum of its epics: the dashboard shows its estimate and each epic.
+5. **Epic document.** Breaks epic k down into subtasks, with their estimates and dependencies, when the epic is about to start. Reviewed and approved as a pull request.
+6. **Epic document merged.** The subtask issues are created as sub-issues of the epic issue, each with its `Estimate` and its dependencies on other subtasks. The epic is now the sum of its subtasks, and the plan's figure for it starts to drift: expected, and never corrected in the plan.
+7. **During the work.** Subtasks are added, split or withdrawn, and dependencies and blockers change, on the issues alone. The epic's own `Estimate` then drifts from the sum of its subtasks, and the documents from both; none of them needs a pull request to catch up. A pull request names each subtask issue it finishes with `Closes #N`, which is how the dashboard credits it.
+
+### Which source wins
+
+Each estimate and each dependency is read from the most specific source that states it:
+
+1. **The subtask issue:** its `Estimate` and its dependencies.
+2. **The epic issue:** its `Estimate` and its dependencies; where the issue states none, the epic document's estimate line and **Depends on**.
+3. **The plan:** its estimate line and dependencies, in the markdown only.
+4. **The RFC** defines neither, so it is never read for them.
+
+So an epic with subtask issues counts as the sum of their estimates; one without counts at its own `Estimate`, else at its document's or the plan's figure. Dependencies an issue does not state are read from the level below it: an absent list means "not stated here", not "depends on nothing".
+
 ## Making a plan
 
 ### Inputs
@@ -116,11 +139,11 @@ Each pull request builds, passes its tests and leaves nothing half-wired. Its de
 
 ### Issues
 
-Issues are created only on request and link to the documents without copying them.
+Issues link to the documents without copying them. Epic issues are created when the plan merges, subtask issues when the epic document merges (see the lifecycle above).
 
 - The epic issue is labeled `epic`, `rfc-<n>-<slug>` and `rfc-<n>-epic-<k>`.
 - Subtask issues wait until the epic document has merged. Each is a sub-issue of the epic issue, with the last two labels only.
-- All join the project board; only subtask issues fill its `Estimate` field.
+- All join the project board; epic and subtask issues fill its `Estimate` field.
 - The release is the milestone of the RFC's **roadmap epic**, an issue labeled `roadmap` and `rfc-<n>-<slug>`. Epic issues and their subtask issues copy its milestone.
 
 ## Checking a document
