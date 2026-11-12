@@ -12,3 +12,10 @@ the file it comes from; when a page and its source differ, the source wins and t
 The design itself lives in the RFCs under
 [`docs/internals/rfcs`](https://github.com/cubbit/dittofs/tree/develop/docs/internals/rfcs), and the plans and epic
 breakdowns under [`docs/internals/planning`](https://github.com/cubbit/dittofs/tree/develop/docs/internals/planning).
+
+## Useful links
+
+These may be private and ask you to sign in with Cubbit credentials.
+
+- [Progress Dashboard](https://claude.ai/artifact/6rZ8bgGK8mMkLSxdqyaQUJ?sk=b1N2No2Cu_0xW2QBAmc-cA)
+- [Cubbit Onboarding](https://onboard.ds3.cubbit.dev/)
