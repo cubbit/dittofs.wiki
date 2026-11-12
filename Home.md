@@ -19,3 +19,4 @@ These may be private and ask you to sign in with Cubbit credentials.
 
 - [Progress Dashboard](https://claude.ai/artifact/6rZ8bgGK8mMkLSxdqyaQUJ?sk=b1N2No2Cu_0xW2QBAmc-cA)
 - [Cubbit Onboarding](https://onboard.ds3.cubbit.dev/)
+- [DittoFS performance benchmarks and contributors](https://bookish-adventure-7zjyk2w.pages.github.io/)
