@@ -18,6 +18,6 @@ breakdowns under [`docs/internals/planning`](https://github.com/cubbit/dittofs/t
 These may be private and ask you to sign in with Cubbit credentials.
 
 - [Cubbit Onboarding](https://onboard.ds3.cubbit.dev/)
-- [Learn DittoFS: slide decks that explain the RFCs](https://cubbit.github.io/dittofs-learn/)
+- [Learn DittoFS: slide decks that explain the RFCs](https://dittofs-learning.s3.cubbit.eu/index.html)
 - [Progress Dashboard](https://claude.ai/artifact/6rZ8bgGK8mMkLSxdqyaQUJ?sk=b1N2No2Cu_0xW2QBAmc-cA)
 - [DittoFS performance benchmarks and contributors](https://bookish-adventure-7zjyk2w.pages.github.io/)
